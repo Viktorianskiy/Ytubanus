@@ -1,6 +1,6 @@
 # Ютубанус · Android TV
 
-[**Скачать APK для Android TV**](https://github.com/Viktorianskiy/Ytubanus/releases/download/v0.8.0/Ytubanus-v0.8.0.apk) · [Все версии](https://github.com/Viktorianskiy/Ytubanus/releases)
+[**Скачать APK для Android TV**](https://github.com/Viktorianskiy/Ytubanus/releases/download/v0.8.1/Ytubanus-v0.8.1.apk) · [Все версии](https://github.com/Viktorianskiy/Ytubanus/releases)
 
 ## Установка на телевизор
 
@@ -19,7 +19,7 @@
 
 Во время воспроизведения панель скрывается через 3 секунды. Нажмите вниз для просмотра очереди, канала и подписок. «Назад» возвращает к ролику.
 
-## Сборка 0.8.0
+## Сборка 0.8.1
 
 1. Установите JDK 17, Android SDK 36 и Gradle 9.4.1.
 2. Для ARMv7 извлеките `lib/armeabi-v7a/libwg-go.so` из [AmneziaWG v3.1.20260814](https://github.com/amnezia-vpn/amneziawg-android/releases/tag/v3.1.20260814) в `app/src/main/jniLibs/armeabi-v7a/`. SHA-256 библиотеки указан ниже.
