@@ -1,5 +1,7 @@
 # Ютубанус · Android TV
 
+**Ютубанус — бесплатное приложение для просмотра YouTube без рекламы на Android TV.** Плеер пропускает рекламные вставки YouTube перед видео и во время просмотра. Реклама, которую автор включил в сам ролик, остаётся.
+
 [**Скачать APK для Android TV**](https://github.com/Viktorianskiy/Ytubanus/releases/download/v0.9.3/Ytubanus-v0.9.3.apk) · [Все версии](https://github.com/Viktorianskiy/Ytubanus/releases)
 
 ## Что изменилось в 0.9.3
